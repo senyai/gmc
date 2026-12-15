@@ -116,7 +116,10 @@ class CustomQuadrangle(HasTags, Quadrangle):
     from_json = classmethod(from_json_polygon)
 
     def __init__(
-        self, schema: TaggedObjects, frame=QtGui.QPolygonF(), **kwargs: Any
+        self,
+        schema: TaggedObjects,
+        frame: QtGui.QPolygonF = QtGui.QPolygonF(),
+        **kwargs: Any,
     ):
         super().__init__(frame, **kwargs)
         self._schema = schema
